@@ -1,0 +1,485 @@
+*{
+    padding: 0%;
+    margin: 0%;
+    box-sizing: border-box;
+}
+body{
+    background-color: whitesmoke;
+}
+.one{
+    background-image: url(../images/Tips-to-Improve-Teamwork-In-The-Workplace1.jpg);
+    background-repeat: no-repeat;
+    background-size: 100% 100%;
+    height: 100vh;
+    width: 100%;
+}
+.two{
+    height: 100vh;
+    width: 100%;
+    background-color: rgba(0, 0, 0, 0.54);
+    color: white;
+    text-align: center;
+    padding-top: 20%;
+}
+.two button{
+    border-radius: 30px;
+    padding: 15px;
+}
+.three{
+    position: fixed;
+    top: 0;
+    left: 0%;
+    right: 0%;
+    background-color: black;
+    z-index: 1;
+}
+.head{
+    text-align: center;
+position: relative;
+}
+.head ::after{
+    height: 3px;
+    width: 5%;
+    background-color:rgb(92, 255, 47);
+    content: "";
+    position: absolute;
+    left: 47.5%;
+    top: 120%;
+}
+.head::before{
+    content: "ABOUT ME";
+    color: rgba(128, 128, 128, 0.26);
+    font-size: 500%;
+    position: absolute;
+    font-weight:700 ;
+    left:39%;
+    top: -110%;
+}
+.big{
+    display: flex;
+    justify-content: space-evenly;
+    height: 70vh;
+}
+.parent{
+    display: flex;
+    height: 35vh;
+    
+}
+.father{
+    width: 50%;
+}
+.mother{
+    width: 50%;
+}
+.mother button{
+    border-radius: 30px;
+    padding: 15px 45px;
+    font-size: larger;
+}
+.once{
+    position: relative;
+}
+.child h5::after{
+    width: 1px;
+    height: 70px;
+    content: "";
+    background-color: gray;
+    position: absolute;
+   left:20%;
+    top: 20%;
+}
+.twice{
+    position: relative;
+}
+.child h5::after{
+    width: 1px;
+    height: 70px;
+    content: "";
+    background-color: gray;
+    position: absolute;
+  left: 20%;
+    top: 20%;
+}
+.threetimes{
+    position: relative;
+}
+.child h5::after{
+    width: 1px;
+    height: 70px;
+    content: "";
+    background-color: gray;
+    position: absolute;
+left: 220px;
+    top: 20%;
+}
+.nine{
+    height: 60vh;
+ background-color:whitesmoke;
+}
+.ten{
+    text-align: center;
+position: relative;
+padding-top:50PX ;
+}
+.ten ::after{
+    height: 3px;
+    width: 5%;
+    background-color:rgb(92, 255, 47);
+    content: "";
+    position: absolute;
+    left: 47.5%;
+    top: 120%;
+}
+.ten::before{
+    content: "SERVICE";
+    color: rgba(128, 128, 128, 0.26);
+    font-size: 500%;
+    position: absolute;
+    font-weight:700 ;
+    left:37%;
+    top: 10%;
+}
+.tentwo i{
+    color:green;
+    font-size: 20px;
+    padding-right: 50px;
+}
+.tentwo i:hover{
+    color:red;
+}
+.tenthree{
+    position: relative;
+    text-align: center;
+    padding-top: 50px;
+}
+.tenthree::after{
+    height: 3px;
+    width: 5%;
+    background-color:rgb(92, 255, 47);
+    content: "";
+    position: absolute;
+    left: 47.5%;
+    top: 120%;
+}
+.tenthree::before{
+    content: "SUMMARY";
+    color: rgba(128, 128, 128, 0.26);
+    font-size: 500%;
+    position: absolute;
+    font-weight:700 ;
+    left:38.5%;
+    top: 10%;
+}
+.tensex{
+    height: 28vh;
+    width: 100%;
+border: rgba(128, 128, 128, 0.364) 1px solid;
+border-radius:5px ;
+padding-top: 30px;
+padding-left: 20px;
+}
+.tensex h4{
+    width: 21%;
+    padding: 4px;
+    border-radius: 5px;
+}
+.tenfive{
+    width: 49%;
+}
+.teneight{
+    width: 100%;
+}
+.tennine{
+    width: 97%;
+}
+.tenten button{
+ border-radius: 30px;
+    padding: 10px 10px;
+    font-size: larger;
+}
+.tentenone{
+    background-color: whitesmoke;
+    height: 130vh;
+}
+.headthree{
+    position: relative;
+    text-align: center;
+    padding-top: 50px;
+}
+.headthree::after{
+    height: 3px;
+    width: 5%;
+    background-color:rgb(92, 255, 47);
+    content: "";
+    position: absolute;
+    left: 47.5%;
+    top: 120%;
+}
+.headthree::before{
+    content: "PORTFOLIO";
+    color: rgba(128, 128, 128, 0.26);
+    font-size: 500%;
+    position: absolute;
+    font-weight:700 ;
+    left:33%;
+    top: 10%;
+}
+.tentenone{
+    height: 160vh;
+}
+.tententwo{
+    display: flex;
+    flex-flow: row;
+}
+.iamgeone{
+    display: flex;
+    flex-flow: column;
+    width: 100%;
+}
+.imageone img{
+    width: 100%;
+}
+
+.tententhree{
+    position: relative;
+}
+.tentenfive{
+    background-color: rgba(0, 0, 0, 0.592);
+    text-align: center;
+    width: 100%;
+    position: absolute;
+    top: 0%;
+    bottom: 0%;
+    left: 0%;
+    right: 0%;
+    padding-top: 30%;
+    color: white;
+    opacity: 0;
+}
+.tentenfour{
+    position: relative;
+}
+.tentensex{
+    background-color: rgba(0, 0, 0, 0.592);
+    text-align: center;
+    width: 100%;
+    position: absolute;
+    top: 0%;
+    bottom: 0%;
+    left: 0%;
+    right: 0%;
+    padding-top: 60%;
+    color: white;
+    opacity: 0;
+}
+.iamgetwo{
+    display: flex;
+    flex-flow: column;
+    width: 100%;
+}
+.tentenseven img{
+    width: 100%;
+}
+.tenteneight img{
+    width: 100%;
+    height: 50%;
+}
+.tentenseven{
+    position: relative;
+}
+.tentennine{
+    background-color: rgba(0, 0, 0, 0.592);
+    text-align: center;
+    width: 100%;
+    position: absolute;
+    top: 0%;
+    bottom: 0%;
+    left: 0%;
+    right: 0%;
+    padding-top: 70%;
+    color: white;
+    opacity: 0;
+}
+.tenteneight{
+    position: relative;
+}
+.tententen{
+    background-color: rgba(0, 0, 0, 0.592);
+    text-align: center;
+    width: 100%;
+    position: absolute;
+    top: 0%;
+    bottom: 0%;
+    left: 0%;
+    right: 0%;
+    padding-top: 50%;
+    color: white;
+    opacity: 0;
+}
+.iamgethree{
+    display: flex;
+    flex-flow: column;
+    width: 100%;
+}
+.tententenone img{
+    width: 100%;
+}
+.tentententhree img{
+    width: 100%;
+}
+.tententenfive img{
+    width: 100%;
+}
+.tententenone{
+    position: relative;
+}
+.tentententwo{
+    background-color: rgba(0, 0, 0, 0.592);
+    text-align: center;
+    width: 100%;
+    position: absolute;
+    top: 0%;
+    bottom: 0%;
+    left: 0%;
+    right: 0%;
+    padding-top: 30%;
+    color: white;
+    opacity: 0;
+}
+.tentententhree{
+    position: relative;
+}
+.tententenfour{
+    background-color: rgba(0, 0, 0, 0.592);
+    text-align: center;
+    width: 100%;
+    position: absolute;
+    top: 0%;
+    bottom: 0%;
+    left: 0%;
+    right: 0%;
+    padding-top: 30%;
+    color: white;
+    opacity: 0;
+}
+.tententenfive{
+    position: relative;
+}
+.tententensex{
+    background-color: rgba(0, 0, 0, 0.592);
+    text-align: center;
+    width: 100%;
+    position: absolute;
+    top: 0%;
+    bottom: 0%;
+    left: 0%;
+    right: 0%;
+    padding-top: 50%;
+    color: white;
+    opacity: 0;
+}
+.tententensex:hover{
+    opacity: 1;
+}
+.tententenfour:hover{
+    opacity: 1;
+}
+.tentententwo:hover{
+    opacity: 1;
+}
+.tententen:hover{
+    opacity: 1;
+}
+.tentennine:hover{
+    opacity: 1;
+}
+.tentensex:hover{
+    opacity: 1;
+}
+.tentenfive:hover{
+    opacity: 1;
+}
+.headfive{
+    position: relative;
+    text-align: center;
+    padding-top: 50px;
+}
+.headfive::after{
+    height: 3px;
+    width: 5%;
+    background-color:rgb(92, 255, 47);
+    content: "";
+    position: absolute;
+    left: 47.5%;
+    top: 120%;
+}
+.headfive::before{
+    content: "TESTIMONIAL";
+    color: rgba(128, 128, 128, 0.26);
+    font-size: 500%;
+    position: absolute;
+    font-weight:700 ;
+    left:29%;
+    top: 10%;
+}
+.commentone{
+    width: 49%;
+}
+.commentone img{
+    border-radius: 50%;
+}
+.Profileclient{
+    padding-left: 3%;
+    padding-top: 3%;
+}
+.nameclient{
+    padding-left: 3%;
+    }
+    .commentone i{
+        color: gold;
+        padding-left: 3%;
+    }
+    .commentone h4{
+padding-left: 3%; ;
+    }
+ .carousel-indicators [data-bs-target] {
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+}
+
+.carousel-indicators .active {
+  background-color: green;
+}
+
+.carousel-indicators {
+  bottom: -20px;
+}
+.headfinal{
+    position: relative;
+    text-align: center;
+    padding-top: 50px;
+}
+.headfinal::after{
+    height: 3px;
+    width: 5%;
+    background-color:rgb(92, 255, 47);
+    content: "";
+    position: absolute;
+    left: 47.5%;
+    top: 120%;
+}
+.headfinal::before{
+    content: "CONTACT";
+    color: rgba(128, 128, 128, 0.26);
+    font-size: 500%;
+    position: absolute;
+    font-weight:700 ;
+    left:36%;
+    top: 10%;
+}
+.contactfinal button{
+    border-radius: 30px;
+    padding: 15px 45px;
+    font-size: larger;
+}
